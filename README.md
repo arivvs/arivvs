@@ -1,5 +1,5 @@
 # 💫 About Me:
-Junior Python developer<br>Studying c++ <br>
+Junior Python developer<br>Studying c, c++ and rust <br>
 Speaken languages: Russian/English/Bulgarian
 <br>
 
